@@ -42,7 +42,7 @@ const HomePage = () => {
             <NavBar />
             <div className="mb-8">
                 <h1 className="my-5 font-bold text-2xl">Featured Albums</h1>
-                <div className="flex overflow-auto gap-4">
+                <div className="grid grid-cols-4 overflow-auto gap-4">
                     {albums.map((item) => (
                         <AlbumCard
                             key={item._id}
@@ -57,7 +57,7 @@ const HomePage = () => {
 
             <div className="mb-8">
                 <h1 className="my-5 font-bold text-2xl">Featured Songs</h1>
-                <div className="flex overflow-auto gap-4">
+                <div className="grid grid-cols-4 overflow-auto gap-4">
                     {songs.map((item) => (
                         <SongCard
                             key={item._id}
